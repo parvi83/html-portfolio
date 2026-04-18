@@ -1,32 +1,64 @@
 <!DOCTYPE html>
 
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>My website</title>
-  </head>
 
-  <body>
-    <h1>Parvi's website portfolio</h1>
-    <h2>I'm a web developer</h2>
-    <hr />
-    <h3><a href="./public/movie-ranking.html">Movie Ranking Project</a></h3>
-    <img
-      src="./assets/images/movie-ranking.png"
-      height="200"
-      alt="movie ranking project preview"
-    />
-    <h3><a href="./public/birthday-invite.html">Birthday invite Project</a></h3>
-    <img
-      src="./assets/images/birthday-invite.png"
-      height="200"
-      alt="birthday invite project preview"
-    />
-    <hr />
-    <a href="./public/about.html">About</a>
-    <a href="./public/contact.html">Contact</a>
-  </body>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@400..700&display=swap" rel="stylesheet">
+  <title>Paul Jarvis Portfolio</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-border">
+      <h1 class="site-title">Web Development Portfolio</h1>
+      <nav class="navbar">
+        <!-- Hamburger Icon -->
+        <button class="hamburger" id="hamburger">
+          <span class="bar"></span>
+          <span class="bar"></span>
+          <span class="bar"></span>
+        </button>
+
+        <!-- Navigation Links -->
+        <ul class="nav-links" id="nav-links">
+          <li><a href="/index.html">Home</a></li>
+          <li><a href="./public/about.html">About</a></li>
+          <li><a href="./public/projects.html">Projects</a></li>
+          <li><a href="./public/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <h2>Welcome!</h2>
+      <p>This site is a living showcase of my work: projects, experiments, and tests I build while completing a
+        full-stack development course on Udemy.</p>
+      <p>Explore design exercises, practice sites, and evolving applications that
+        demonstrate my growing skills in front-end, back-end, and full-stack development.</p>
+      <section class="horizontal-cards">
+        <div class="card">
+          <h3><a href="./public/movie-ranking.html" class="card-link">Movie Ranking Project</a></h3>
+          <img src="./assets/images/movie-ranking.png" class="auto-crop" alt="movie ranking project preview" />
+        </div>
+        <div class="card">
+          <h3><a href="./public/birthday-invite.html" class="card-link">Birthday invite Project</a></h3>
+          <img src="./assets/images/birthday-invite.png" class="auto-crop" alt="birthday invite project preview" />
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+
 </html>
 
 <!-- TODO 1: Create the HTML Boilerplate -->

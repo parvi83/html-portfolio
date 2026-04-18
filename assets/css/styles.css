@@ -1,0 +1,152 @@
+body {
+    min-width: 320px;
+    margin: 0 auto;
+    background: linear-gradient(to top, rgb(0, 0, 0), rgb(26, 38, 0)) fixed;
+}
+
+.container {
+    width: 100%;
+    max-width: min(1100px, 90vw);
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+.site-header {
+    max-width: 1440px;
+    margin: 0 auto;
+    gap: 1rem;
+    padding: .75rem 1rem;
+    font-family: "Pixelify Sans", sans-serif;
+    font-optical-sizing: auto;
+    font-style: normal;
+    color: #aeff00;
+}
+
+.site-title {
+    padding: 0;
+    margin: .75rem;
+}
+
+.header-border {
+    min-width: 12rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0rem 2rem;
+    border: 3px solid #aeff00;
+    border-radius: 2rem;
+    background-color: none;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: none;
+}
+
+.navbar ul {
+    margin: 0;
+}
+
+.nav-links {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.nav-links a {
+    text-decoration: none;
+    font-size: 1.5rem;
+    color: #aeff00;
+}
+
+/* Hamburger Hidden on Desktop */
+.hamburger {
+    display: none;
+    cursor: pointer;
+    background: none;
+    border: none;
+}
+
+.bar {
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    background-color: #aeff00;
+    transition: 0.3s;
+}
+
+main {
+    font-family: 'Open Sans', sans-serif;
+    color: #aeff00;
+}
+
+.horizontal-cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    position: relative;
+    padding: .5rem 1rem;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    border: 1px solid #aeff0092;
+    border-radius: .5rem;
+    background-color: none;
+}
+
+.card a {
+    text-decoration: none;
+    color: #aeff00;
+}
+
+.card-link::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 1;
+}
+
+.auto-crop {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    object-position: right top;
+    align-items: center;
+    padding: 1rem 0rem;
+}
+
+@media (max-width: 768px) {
+  .nav-links {
+    z-index: 1;
+    display: none; /* Hide links on mobile */
+    flex-direction: column;
+    width: 100%;
+    position: absolute;
+    top: 4rem; /* Adjust based on navbar height */
+    right: 0;
+    padding: 1rem;
+    background-color: #aeff00;;
+    text-align: center;
+    border: 1px solid black;
+  }
+  
+  .nav-links.active {
+    display: flex; /* Show when active */
+  }
+  
+  .hamburger {
+    display: block; /* Show hamburger on mobile */
+  }
+}
